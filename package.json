@@ -1,0 +1,12 @@
+{
+  "name": "custom-copilot-agent-demo",
+  "version": "1.0.0",
+  "description": "Demo repo showcasing GitHub Copilot cloud agent subagent handoff",
+  "main": "src/calc.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
